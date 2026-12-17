@@ -77,7 +77,7 @@ def generate_templates(question_file,question_folder):
 
 def main():
     #If the file_names are too long, there are issues with finding the files
-    dirs=["questions/original_topics","questions/new_topics"]
+    dirs=["questions/original_topics","questions/new_topics","ai_generated_questions"]
     for dir in dirs:
         for question_file in os.listdir(dir):
             start_location=f"{dir}/{question_file}"
